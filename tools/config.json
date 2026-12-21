@@ -1,0 +1,33 @@
+{
+ "n": 3235,
+ "name": "Stonework Project Planner",
+ "function": "plans how much granite block a stonework project needs, with waste allowance and cost",
+ "palette": "#94a3b8",
+ "layout": "grid",
+ "port": 32350,
+ "defaults": [
+  12.0,
+  0.21,
+  14.0,
+  72.0
+ ],
+ "result": [
+  5.0,
+  360.0,
+  2.52,
+  30.0
+ ],
+ "inputs": [
+  "Pieces to make",
+  "Material per piece (yield units)",
+  "Waste allowance (%)",
+  "Price per unit of granite block"
+ ],
+ "outputs": [
+  "blocks to buy",
+  "Material cost",
+  "Gross material (yield units)",
+  "Bench hours"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 95 L78 25 L95 38 L52 102 Z M78 25 L88 12 L104 28 L95 38\" fill=\"#94a3b8\"/></svg>"
+}
