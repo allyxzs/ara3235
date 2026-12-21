@@ -1,0 +1,10 @@
+name: ara3235
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Stonework Project Planner — plans how much granite block a stonework project needs, with waste allowance and cost (ARA 3235, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3235:
+    main: src/main.cr
